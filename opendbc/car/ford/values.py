@@ -187,7 +187,7 @@ class CAR(Platforms):
   )
   FORD_EDGE_MK2 = FordEdgePlatformConfig(
     [FordCarDocs("Ford Edge 2020-23", "Adaptive Cruise Control with Lane Centering")],
-    CarSpecs(mass=1933, wheelbase=2.824, steerRatio=15.3),
+    CarSpecs(wheelbase=2.824, steerRatio=15.3),
   )
 
 
